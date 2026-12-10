@@ -13,6 +13,10 @@ El permiso `packages: write` se reserva para el trabajo de publicación. La imag
 
 ## Verificación
 
+- **GitHub Actions:** la [ejecución del commit `c297f82`](https://github.com/goizmo/github-actions-cicd-portfolio/actions/runs/34059219048) completó los trabajos de validación y publicación.
+- **Imagen pública:** [paquete en GitHub Container Registry](https://github.com/goizmo/github-actions-cicd-portfolio/pkgs/container/github-actions-cicd-portfolio) con etiqueta `c297f8234166b5cfd5b14603aebc76b6c1ea406c`.
+- **Prueba local (10 de diciembre de 2026):** `pytest -q` devolvió `1 passed` para el commit `0b7f140`. Esta comprobación local no volvió a publicar la imagen.
+
 1. En [Actions](../../actions), abre una ejecución y comprueba el resultado de ambos pasos de validación.
 2. En un `push` a `main`, comprueba el resultado del trabajo de publicación y que la etiqueta de la imagen corresponda al commit.
 
